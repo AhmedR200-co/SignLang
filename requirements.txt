@@ -1,0 +1,5 @@
+# SignLang web demo (streamlit run streamlit_app.py)
+streamlit
+mediapipe
+opencv-python
+numpy
